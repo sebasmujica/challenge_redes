@@ -1,0 +1,9 @@
+# Ignorar todo por defecto
+*
+
+# Conservar solo los archivos principales del ejemplo
+!.gitignore
+!README.md
+!server_thread.py
+!cliente_thread.py
+
